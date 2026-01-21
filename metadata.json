@@ -1,5 +1,7 @@
 {
-  "name": "Copy of VibeTranslator",
-  "description": "A high-performance, elegant text translator powered by Gemini with history tracking and instant copy features.",
-  "requestFramePermissions": []
+  "name": "VibeTranslator",
+  "description": "A high-performance, elegant text translator powered by Gemini with history tracking, instant copy, and voice-to-text features.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
 }
